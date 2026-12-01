@@ -157,13 +157,13 @@ function Landing({ onChooseDate }) {
           <div className="hero-image-wrap">
             <img
               className="hero-image-blur"
-              src="/assets/workshop-hero.png"
+              src="/Figma-Fotokurs/assets/workshop-hero.png"
               alt=""
               aria-hidden="true"
             />
             <img
               className="hero-image"
-              src="/assets/workshop-hero.png"
+              src="/Figma-Fotokurs/assets/workshop-hero.png"
               alt="Grön skog och en liten bro över ett vattendrag"
             />
           </div>
@@ -356,7 +356,7 @@ function CalendarMonth({ month, days, onChooseDate, notice, showLegend }) {
             if (date.isAdjacentMonth) {
               return (
                 <span className="calendar-day is-outside-month" key={`${date.monthIndex}-${date.day}`} aria-hidden="true">
-                  <img src="/assets/calendar-day.svg" alt="" />
+                  <img src="/Figma-Fotokurs/assets/calendar-day.svg" alt="" />
                   <span>
                     {date.day}
                     <small>{monthAbbreviation}</small>
@@ -374,7 +374,7 @@ function CalendarMonth({ month, days, onChooseDate, notice, showLegend }) {
                 type="button"
                 aria-label={`Boka den ${date.day} november`}
               >
-                <img src="/assets/calendar-available.svg" alt="" />
+                <img src="/Figma-Fotokurs/assets/calendar-available.svg" alt="" />
                 <span>
                   {date.day}
                   <small>{month.slice(0, 3)}</small>
@@ -388,7 +388,7 @@ function CalendarMonth({ month, days, onChooseDate, notice, showLegend }) {
                 role="img"
                 aria-label={`${date.day} ${month.toLowerCase()}, ej tillgänglig`}
               >
-                <img src="/assets/calendar-day.svg" alt="" />
+                <img src="/Figma-Fotokurs/assets/calendar-day.svg" alt="" />
                 <span>
                   {date.day}
                   <small>{month.slice(0, 3)}</small>
@@ -714,7 +714,7 @@ function Confirmation({ selectedDate, onCancel }) {
         <div className="confirmation-hero-media">
           <img
             className="confirmation-hero"
-            src="/assets/booking-confirmation-hero.png"
+            src="/Figma-Fotokurs/assets/booking-confirmation-hero.png"
             alt="En bro bland grönskande träd"
           />
         </div>
@@ -751,7 +751,7 @@ function Confirmation({ selectedDate, onCancel }) {
         </div>
         <img
           className="confirmation-photographer"
-          src="/assets/booking-photographer.png"
+          src="/Figma-Fotokurs/assets/booking-photographer.png"
           alt="Fotograf som håller en kamera"
         />
         <div className="confirmation-outro-actions">
