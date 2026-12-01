@@ -62,11 +62,11 @@ const courseDetails = [
 
 const inspirationImages = [
   {
-    src: '/assets/workshop-forest-light.png',
+    src: '/Figma-Fotokurs/assets/workshop-forest-light.png',
     alt: 'Solstrålar mellan träd i skogen',
   },
   {
-    src: '/assets/workshop-forest-golden.png',
+    src: '/Figma-Fotokurs/assets/workshop-forest-golden.png',
     alt: 'Solbelysta grenar över skogen',
   },
   {
@@ -74,7 +74,7 @@ const inspirationImages = [
     alt: 'Mörk skog med ett mjukt ljus',
   },
   {
-    src: '/assets/workshop-mist.png',
+    src: '/Figma-Fotokurs/assets/workshop-mist.png',
     alt: 'Dimma över en grön skog',
   },
 ]
