@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react'
 import { tanstackRouter } from '@tanstack/router-plugin/vite'
 
 export default defineConfig({
+  base: '/Figma-Fotokurs/',
   plugins: [
     tanstackRouter({ target: 'react', disableTypes: true, generatedRouteTree: './src/routeTree.gen.js' }),
     react(),
