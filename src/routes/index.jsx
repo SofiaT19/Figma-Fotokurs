@@ -70,7 +70,7 @@ const inspirationImages = [
     alt: 'Solbelysta grenar över skogen',
   },
   {
-    src: '/assets/workshop-forest-dark.png',
+    src: '/Figma-Fotokurs/assets/workshop-forest-dark.png',
     alt: 'Mörk skog med ett mjukt ljus',
   },
   {
